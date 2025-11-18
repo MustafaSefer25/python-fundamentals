@@ -1,78 +1,45 @@
-📊 NumPy & Pandas Practice
+# Python Fundamentals 🐍
+Bu proje, Python programlama diline giriş yapmak ve temel kavramları uygulamalı olarak öğrenmek için hazırlanmıştır.  
+Notebook içerisinde değişkenler, veri tipleri, operatörler, koşullar, döngüler, fonksiyonlar ve temel veri yapıları gibi konular detaylı örneklerle işlenmiştir.
 
-Bu repo, NumPy ve Pandas kütüphanelerini kullanarak temel veri işleme, veri manipülasyonu ve veri analizi pratiklerini içerir.
-Amaç, veri analizi sürecinin temellerine hâkim olmak ve gerçek veri projeleri için güçlü bir altyapı oluşturmaktır.
+---
 
-🔧 Kullanılan Teknolojiler
+## 📌 İçerik Başlıkları
+- Python'a Giriş  
+- Veri Tipleri (int, float, str, bool)  
+- Hesaplama & Mantıksal Operatörler  
+- Koşullu İfadeler (if-elif-else)  
+- Döngüler (for, while)  
+- Fonksiyonlar (def)  
+- Veri Yapıları  
+  - List
+  - Tuple
+  - Set
+  - Dictionary
+- Hata Yönetimi (try–except)
 
-Python
+---
 
-NumPy
+## 📂 Dosyalar
+| Dosya | Açıklama |
+|-------|----------|
+| **python-fundamentals.ipynb** | Tüm Python temellerini içeren interaktif notebook |
 
-Pandas
+---
 
-Jupyter Notebook
+## 🎯 Teknik Gereksinimler
+- Python 3.8+
+- Jupyter Notebook / JupyterLab
+- İsteğe bağlı: VSCode, Anaconda
 
-📚 İçerik
+---
 
-Bu repoda aşağıdaki konu başlıklarına ait uygulamalar bulunmaktadır:
+## 🚀 Nasıl çalıştırılır?
+```bash
+git clone https://github.com/KULLANICI_ADIN/python-fundamentals.git
+cd python-fundamentals
+jupyter notebook
 
-NumPy Çalışmaları
-
-Diziler (arrays) oluşturma
-
-Veri tipi dönüşümleri
-
-İndeksleme ve dilimleme
-
-Evrensel fonksiyonlar
-
-İstatistiksel fonksiyonlar (mean, median, std, var)
-
-Çok boyutlu diziler
-
-Sıralama (sort), filtreleme, boolean mask kullanımı
-
-Pandas Çalışmaları
-
-DataFrame & Series oluşturma
-
-CSV dosyası okuma
-
-Kolon/satır seçimi (loc/iloc)
-
-Filtreleme
-
-Eksik veri yönetimi
-
-Gruplama (groupby)
-
-Birleştirme ve bir araya getirme (merge, concat)
-
-Temel EDA işlemleri
-
-🧪 Uygulamalar
-
-Her bölümde, öğrendiğim yöntemlerle küçük veri setleri üzerinde pratik yapılmıştır.
-Amaç: Temel veri işleme kaslarını güçlendirmek.
-
-🎯 Hedef
-
-Bu repo, ileri aşamada yapılacak olan:
-
-EDA projeleri
-
-Makine öğrenmesi modelleri
-
-Veri temelli gerçek dünya uygulamaları
-
-için sağlam bir temel oluşturur.
-
-
-Nasıl Çalıştırılır?
-pip install numpy pandas
-jupyter lab
-Notebook dosyalarını açarak tüm örnekleri çalıştırabilirsiniz.
 
 👤 Hazırlayan
 
